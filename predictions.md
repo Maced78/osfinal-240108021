@@ -1,0 +1,26 @@
+# Predictions - 240108021
+
+<!-- Write your OWN guess BEFORE you look/run anything. Do not edit a guess later; if it was wrong,
+     that is fine, explain it in the report. Commit after each section. -->
+
+## Part A (before looking)
+- CPU cores (physical / logical):
+- RAM:
+- Running processes now:
+- Page size:
+
+## Part B (before calculating)
+- Lowest average waiting time among FCFS / SJF / RR / SRTF:
+- Lowest average response time:
+
+## Part C (before simulating)
+- LRU page faults with F=5:
+- Will one more frame (F+1=6) help FIFO? By how much?
+
+## Part D
+- D1: how many increments will be lost (out of 400000)?
+- D2: fastest buffer size (1 / 5 / 50)?
+
+## Part E
+- 4 KB vs 1 MB blocks: which is faster, by how much?
+- How much slower will fsync be?
