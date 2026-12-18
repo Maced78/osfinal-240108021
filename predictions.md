@@ -5,8 +5,8 @@
 - Page size: I think the page size is 2 KB.# Predictions - 240108021
 
 ## Part B (before calculating)
-- Lowest average waiting time among FCFS / SJF / RR / SRTF:
-- Lowest average response time:
+- Lowest average waiting time among FCFS / SJF / RR / SRTF: I think SJF, because it always runs the shortest job first, so short jobs do not wait behind long ones.
+- Lowest average response time: I think FCFS, because it runs the jobs slowly one after another in arrival order, without switching between them.
 
 ## Part C (before simulating)
 - LRU page faults with F=5:
