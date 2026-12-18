@@ -1,13 +1,8 @@
-# Predictions - 240108021
-
-<!-- Write your OWN guess BEFORE you look/run anything. Do not edit a guess later; if it was wrong,
-     that is fine, explain it in the report. Commit after each section. -->
-
 ## Part A (before looking)
-- CPU cores (physical / logical):
-- RAM:
-- Running processes now:
-- Page size:
+- CPU cores (physical / logical): I think my laptop has 24 logical processors. I am not sure about the physical cores, maybe half of that (12).
+- RAM: I expect about 32 GB of RAM.
+- Running processes now: I guess around 300-400 processes, because the browser and background services start many of them.
+- Page size: I think the page size is 2 KB.# Predictions - 240108021
 
 ## Part B (before calculating)
 - Lowest average waiting time among FCFS / SJF / RR / SRTF:
