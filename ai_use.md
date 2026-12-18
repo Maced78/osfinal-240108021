@@ -1,5 +1,10 @@
 # AI use - 240108021
 
-| Date | What I asked | What I did with the answer |
-|---|---|---|
-| 2026-12-18 | Gave the project PDF and params.py to Claude (Anthropic) and asked it to explain every part in Turkish and to write the programs (common.py, sched.py, paging.py, disk.py, burn.py, sleeper.py, run_burn.sh, touch.py, race.py, buffer.py, philo.py, fileio.py, machine_info.sh, run_all.sh). | Read every program line by line, ran them on my own machine, compared the simulator output with my hand-drawn Gantt charts and page tables. Measurements and predictions are my own. |
+| 2026-12-18 | Asked how to use git without a GitHub repo, and what to do step by step on day 1.
+| Followed the steps; learned that `git init` makes a local repository in .git. Added a private GitHub repo as a backup. |
+| 2026-12-18 | Asked what "page size" means, to make a better guess. | Claude explained the idea but did not tell the value; 
+I kept my own guess in predictions.md. |
+| 2026-12-18 | Gave the output of machine_info.sh and asked Claude to fill machine.md and draft answers for Q1 and Q2. | 
+Checked every value against my terminal output, edited the answers to match my real guesses. |
+| 2026-12-18 | Showed my log.md for day 1 and asked for feedback. | Rewrote the "Problem" line in my own words (git repo question). |
+
