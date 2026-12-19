@@ -1,0 +1,6 @@
+touch.py --pause, measured from another terminal with: ps -o pid,min_flt,maj_flt,rss -p 13098
+stage          MINFL  MAJFL  RSS(kB)
+before mmap     1149      0    11456
+after mmap      1149      0    11456
+after pass 1    9342      0    44288
+after pass 2    9342      0    44288

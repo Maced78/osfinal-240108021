@@ -30,7 +30,7 @@ def stage(name, pause):
     mn, mj = faults()
     print(f"[{name:13}] minflt={mn:>8} majflt={mj:>3} RSS={rss_kb():>8} kB", flush=True)
     if pause:
-        input(f"   PID={os.getpid()} - ps ile bak, sonra Enter... ")
+        input(f"   PID={os.getpid()} - check with ps, then press Enter... ")
 
 
 def main():
@@ -40,7 +40,7 @@ def main():
     size = p["S"] // 2 * 1024 * 1024           # S/2 MB
     page = mmap.PAGESIZE                       # Part A'daki sayfa boyutu (Linux: 4096)
     npages = size // page
-    print(f"size={size // 2**20} MB page={page} B pages={npages} (beklenen fault ~{npages})")
+    print(f"size={size // 2**20} MB page={page} B pages={npages} (expected faults ~{npages})")
 
     stage("before mmap", pause)
     mem = mmap.mmap(-1, size)                  # -1 = dosya yok -> anonim bellek

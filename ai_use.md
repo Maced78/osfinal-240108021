@@ -8,3 +8,5 @@ I kept my own guess in predictions.md. |
 Checked every value against my terminal output, edited the answers to match my real guesses. |
 | 2026-12-18 | Showed my log.md for day 1 and asked for feedback. | Rewrote the "Problem" line in my own words (git repo question). |
 
+| 2026-12-19 | Asked Claude to explain the Part C prediction questions (frames, LRU, FIFO). 
+| 2026-12-19 | Asked how to see page faults with an OS tool and how to wrap long lines in nano. | Ran touch.py --pause with ps -o min_flt,maj_flt,rss in a second terminal; enabled softwrap in ~/.nanorc. |

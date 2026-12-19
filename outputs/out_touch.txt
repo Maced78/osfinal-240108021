@@ -1,24 +1,24 @@
-ID=240108021 HOST=mac TIME=2026-12-19 21:26:11
-size=32 MB page=4096 B pages=8192 (beklenen fault ~8192)
-[before mmap  ] minflt=    1168 majflt=  1 RSS=   11420 kB
-[after mmap   ] minflt=    1170 majflt=  1 RSS=   11424 kB
-PASS 1 time=14.0 ms  new_minor_faults=8192
-[after pass 1 ] minflt=    9363 majflt=  1 RSS=   44256 kB
+ID=240108021 HOST=mac TIME=2026-12-19 21:27:42
+size=32 MB page=4096 B pages=8192 (expected faults ~8192)
+[before mmap  ] minflt=    1172 majflt=  0 RSS=   11448 kB
+[after mmap   ] minflt=    1174 majflt=  0 RSS=   11452 kB
+PASS 1 time=12.0 ms  new_minor_faults=8192
+[after pass 1 ] minflt=    9367 majflt=  0 RSS=   44284 kB
 PASS 2 time=0.2 ms  new_minor_faults=0
-[after pass 2 ] minflt=    9363 majflt=  1 RSS=   44256 kB
-ID=240108021 HOST=mac TIME=2026-12-19 21:26:11
-size=32 MB page=4096 B pages=8192 (beklenen fault ~8192)
-[before mmap  ] minflt=    1174 majflt=  0 RSS=   11420 kB
-[after mmap   ] minflt=    1176 majflt=  0 RSS=   11424 kB
-PASS 1 time=11.6 ms  new_minor_faults=8192
-[after pass 1 ] minflt=    9369 majflt=  0 RSS=   44256 kB
+[after pass 2 ] minflt=    9367 majflt=  0 RSS=   44284 kB
+ID=240108021 HOST=mac TIME=2026-12-19 21:27:42
+size=32 MB page=4096 B pages=8192 (expected faults ~8192)
+[before mmap  ] minflt=    1178 majflt=  0 RSS=   11416 kB
+[after mmap   ] minflt=    1180 majflt=  0 RSS=   11420 kB
+PASS 1 time=15.6 ms  new_minor_faults=8192
+[after pass 1 ] minflt=    9373 majflt=  0 RSS=   44252 kB
 PASS 2 time=0.2 ms  new_minor_faults=0
-[after pass 2 ] minflt=    9369 majflt=  0 RSS=   44256 kB
-ID=240108021 HOST=mac TIME=2026-12-19 21:26:11
-size=32 MB page=4096 B pages=8192 (beklenen fault ~8192)
-[before mmap  ] minflt=    1174 majflt=  0 RSS=   11484 kB
-[after mmap   ] minflt=    1176 majflt=  0 RSS=   11488 kB
-PASS 1 time=8.2 ms  new_minor_faults=8192
-[after pass 1 ] minflt=    9369 majflt=  0 RSS=   44320 kB
+[after pass 2 ] minflt=    9373 majflt=  0 RSS=   44252 kB
+ID=240108021 HOST=mac TIME=2026-12-19 21:27:42
+size=32 MB page=4096 B pages=8192 (expected faults ~8192)
+[before mmap  ] minflt=    1181 majflt=  0 RSS=   11440 kB
+[after mmap   ] minflt=    1183 majflt=  0 RSS=   11444 kB
+PASS 1 time=8.1 ms  new_minor_faults=8192
+[after pass 1 ] minflt=    9376 majflt=  0 RSS=   44276 kB
 PASS 2 time=0.2 ms  new_minor_faults=0
-[after pass 2 ] minflt=    9369 majflt=  0 RSS=   44320 kB
+[after pass 2 ] minflt=    9376 majflt=  0 RSS=   44276 kB
