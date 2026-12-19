@@ -9,8 +9,9 @@
 - Lowest average response time: I think FCFS, because it runs the jobs slowly one after another in arrival order, without switching between them.
 
 ## Part C (before simulating)
-- LRU page faults with F=5:
-- Will one more frame (F+1=6) help FIFO? By how much?
+- LRU page faults with F=5: I expect about 5 page faults.
+- Will one more frame (F+1=6) help FIFO? I think no, because FIFO still only looks at which page was loaded first,
+ so one more frame will not change which pages it removes.
 
 ## Part D
 - D1: how many increments will be lost (out of 400000)?
