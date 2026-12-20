@@ -1,0 +1,8 @@
+ID=240108021 HOST=mac TIME=2026-12-20 21:37:23
+PROD=2 CONS=2 K=3600 BUF=5 mode=ok
+slots=  1 times=0.072 0.068 0.066 median=0.068s missing=0 duplicates=0
+SUM 6481800 EXPECTED 6481800
+slots=  5 times=0.040 0.037 0.033 median=0.037s missing=0 duplicates=0
+SUM 6481800 EXPECTED 6481800
+slots= 50 times=0.013 0.013 0.013 median=0.013s missing=0 duplicates=0
+SUM 6481800 EXPECTED 6481800
