@@ -1,0 +1,14 @@
+ID=240108021 HOST=mac TIME=2026-12-20 21:38:18
+version=1
+DEADLOCK - nobody ate for 3 s
+  fork 0: held by philosopher 0
+  fork 1: held by philosopher 1
+  fork 2: held by philosopher 2
+  fork 3: held by philosopher 3
+  fork 4: held by philosopher 4
+  philosopher 0: holds fork 0, waits for fork 1
+  philosopher 1: holds fork 1, waits for fork 2
+  philosopher 2: holds fork 2, waits for fork 3
+  philosopher 3: holds fork 3, waits for fork 4
+  philosopher 4: holds fork 4, waits for fork 0
+meals: [0, 0, 0, 0, 0]

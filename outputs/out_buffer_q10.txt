@@ -1,0 +1,11 @@
+ID=240108021 HOST=mac TIME=2026-12-20 21:37:32
+PROD=2 CONS=2 K=3600 BUF=5 mode=lockfirst
+slots=5: HANG after 20.0s (deadlock), consumed so far 0
+ID=240108021 HOST=mac TIME=2026-12-20 21:37:52
+PROD=2 CONS=2 K=3600 BUF=5 mode=nolock
+slots=  1 times=0.049 0.070 0.067 median=0.067s missing=0 duplicates=0
+SUM 6481800 EXPECTED 6481800
+slots=  5 times=0.038 0.033 0.051 median=0.038s missing=0 duplicates=0
+SUM 6481800 EXPECTED 6481800
+slots= 50 times=0.024 0.024 0.023 median=0.024s missing=0 duplicates=0
+SUM 6481800 EXPECTED 6481800
