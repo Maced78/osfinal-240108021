@@ -14,9 +14,8 @@
  so one more frame will not change which pages it removes.
 
 ## Part D
-- D1: how many increments will be lost (out of 400000)?
-- D2: fastest buffer size (1 / 5 / 50)?
-
+- D1: how many increments will be lost (out of 400000)? I think about half of them (around 200 000), because the two threads will often read the same value and overwrite each other.
+- D2: fastest buffer size (1 / 5 / 50): I think 1 slot, because the threads can quickly take turns, but 5 slots may also be good because it balances the speed and the load well.
 ## Part E
 - 4 KB vs 1 MB blocks: which is faster, by how much?
 - How much slower will fsync be?

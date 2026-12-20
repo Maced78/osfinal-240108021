@@ -1,0 +1,26 @@
+ID=240108021 HOST=mac TIME=2026-12-20 21:37:03
+python=3.14.4 switchinterval=0.005
+RUN 1 no-lock counter=400000 expected=400000 lost=0 time=0.012s
+RUN 2 no-lock counter=400000 expected=400000 lost=0 time=0.019s
+RUN 3 no-lock counter=400000 expected=400000 lost=0 time=0.019s
+RUN 4 no-lock counter=400000 expected=400000 lost=0 time=0.021s
+RUN 5 no-lock counter=400000 expected=400000 lost=0 time=0.017s
+WIDE 1 no-lock counter=400000 expected=400000 lost=0 time=0.019s
+WIDE 2 no-lock counter=344084 expected=400000 lost=55916 time=0.029s
+WIDE 3 no-lock counter=394888 expected=400000 lost=5112 time=0.026s
+WIDE 4 no-lock counter=400000 expected=400000 lost=0 time=0.021s
+WIDE 5 no-lock counter=400000 expected=400000 lost=0 time=0.020s
+LOCK counter=400000 expected=400000 lost=0 time=0.042s (no-lock 0.015s, x2.8 slower)
+ID=240108021 HOST=mac TIME=2026-12-20 21:37:03
+python=3.14.4 switchinterval=1e-06
+RUN 1 no-lock counter=400000 expected=400000 lost=0 time=0.015s
+RUN 2 no-lock counter=400000 expected=400000 lost=0 time=0.023s
+RUN 3 no-lock counter=400000 expected=400000 lost=0 time=0.020s
+RUN 4 no-lock counter=400000 expected=400000 lost=0 time=0.019s
+RUN 5 no-lock counter=400000 expected=400000 lost=0 time=0.017s
+WIDE 1 no-lock counter=281288 expected=400000 lost=118712 time=0.027s
+WIDE 2 no-lock counter=302062 expected=400000 lost=97938 time=0.026s
+WIDE 3 no-lock counter=303622 expected=400000 lost=96378 time=0.031s
+WIDE 4 no-lock counter=300702 expected=400000 lost=99298 time=0.018s
+WIDE 5 no-lock counter=306080 expected=400000 lost=93920 time=0.022s
+LOCK counter=400000 expected=400000 lost=0 time=0.047s (no-lock 0.015s, x3.2 slower)
