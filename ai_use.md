@@ -10,3 +10,7 @@ Checked every value against my terminal output, edited the answers to match my r
 
 | 2026-12-19 | Asked Claude to explain the Part C prediction questions (frames, LRU, FIFO). 
 | 2026-12-19 | Asked how to see page faults with an OS tool and how to wrap long lines in nano. | Ran touch.py --pause with ps -o min_flt,maj_flt,rss in a second terminal; enabled softwrap in ~/.nanorc. |
+
+| 2026-12-20 | Asked for the day 3 task list and an explanation of race conditions and the D prediction questions. | Wrote my own guesses (half lost, 1 slot fastest).
+| 2026-12-20 | Asked why my photos were not in git. | Found they were in a copy of the folder in Downloads. |
+| 2026-12-20 | Gave the output of race.py, buffer.py and philo.py. | Claude helped to enhance my answers for D1, Q9, Q10, Q11; I saved them in report_notes.md. |

@@ -19,3 +19,8 @@ Learned about the size of pages, which was unknown for me, and also how many thr
 - Did: Calibrated burn.py to about 15 s and ran it with 24, 48 and 48+48 (nice 19) copies, then compared the context switches of burn.py and sleeper.py. I also ran touch.py three times and measured its page faults with ps from a second terminal.
 - Problem: I expected 24 copies to finish in 15 s because I have 24 logical processors, but they took about 37 s. I found out that 16 of them are hyperthreads of 8 P-cores and the other 8 are slower E-cores, so they are not 24 full cores.
 - Learned: mmap does not give real memory; the first write to each page causes a minor page fault (exactly 8192 for 32 MB), and the second pass is about 50 times faster because the pages are already mapped.
+## Day 3 - 2026-12-20
+- Time: 21:15 - 22:28
+- Did: Ran race.py, buffer.py (1, 5, 50 slots and the Q10 modes) and philo.py (deadlock and the ordering fix), drew the wait-for graph and my hand Gantt charts for RR and SRTF.
+- Problem: I committed sched.py before the photo of my hand Gantt charts, because the photos were saved in the wrong folder (an old copy in Downloads). The paper was drawn before I ran sched.py; I moved the photos and committed them as soon as I noticed, without changing the paper or the git history.
+- Learned: counter += 1 never lost an update in Python because of the GIL; only when I split read and write did I see up to 118 712 lost updates. A bigger buffer was faster, not slower.
