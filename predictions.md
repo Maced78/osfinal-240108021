@@ -17,5 +17,5 @@
 - D1: how many increments will be lost (out of 400000)? I think about half of them (around 200 000), because the two threads will often read the same value and overwrite each other.
 - D2: fastest buffer size (1 / 5 / 50): I think 1 slot, because the threads can quickly take turns, but 5 slots may also be good because it balances the speed and the load well.
 ## Part E
-- 4 KB vs 1 MB blocks: which is faster, by how much?
-- How much slower will fsync be?
+- 4 KB vs 1 MB blocks: I think writing with 4 KB blocks is faster, about 256 times faster (1 MB / 4 KB = 256).
+- How much slower will fsync be? I think fsync makes writing slower by (file size / block size) times, so the number of blocks decides it: for example 2 MB with 4 KB blocks and fsync after every block = 512 times slower.
