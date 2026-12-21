@@ -24,3 +24,8 @@ Learned about the size of pages, which was unknown for me, and also how many thr
 - Did: Ran race.py, buffer.py (1, 5, 50 slots and the Q10 modes) and philo.py (deadlock and the ordering fix), drew the wait-for graph and my hand Gantt charts for RR and SRTF.
 - Problem: I committed sched.py before the photo of my hand Gantt charts, because the photos were saved in the wrong folder (an old copy in Downloads). The paper was drawn before I ran sched.py; I moved the photos and committed them as soon as I noticed, without changing the paper or the git history.
 - Learned: counter += 1 never lost an update in Python because of the GIL; only when I split read and write did I see up to 118 712 lost updates. A bigger buffer was faster, not slower.
+## Day 4 - 2026-12-21
+- Time: 21:30 - 22:22
+- Did: Drew the LRU and Clock tables by hand, committed the photos, then ran paging.py with the Belady search, disk.py and fileio.py.
+- Problem: The Clock table was hard because the R bits and the hand change at every fault; at step 14 all R bits were 1, so the hand had to go a full circle before replacing frame 0. I checked my paper with paging.py -v and they matched.
+- Learned: fsync after every 4 KB block made writing 260 times slower (6.8 MB/s), but one fsync at the end of 64 MB cost almost nothing on my NVMe SSD.
