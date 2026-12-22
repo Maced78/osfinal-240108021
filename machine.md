@@ -18,7 +18,7 @@ Screenshots: photos/terminal.png (user@host visible), photos/top.png (top).
 
 **Q1.** My furthest guess was the page size: I guessed 2 KB, but it is 4 KB, so I was off by a factor of two. 
 I also underestimated the processes (I guessed 300-400, there are 468), because I did not count the many kernel threads and
- background services that run even when I only have a browser open.
+ background services that run even when only a few programs are open (browser, terminal, VS Code, Claude).
  My core and RAM guesses were close: 24 logical processors is exactly right, and 30 GiB is the usable part of 32 GB.
 
 **Q2.** My machine has 24 logical processors, so all 6 jobs of Part B could really run at the same time,
