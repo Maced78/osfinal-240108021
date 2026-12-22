@@ -18,3 +18,7 @@ Checked every value against my terminal output, edited the answers to match my r
 | 2026-12-21 | Asked for the day 4 task list and how should I write LRU/Clock tables; | Drew both tables by hand and checked them. |
 | 2026-12-21 | Asked what fsync means, to make the E prediction. | Wrote my own guesses (4 KB 256x faster; fsync slower by file size / block size) |
 | 2026-12-21 | Gave the output of paging.py, disk.py, fileio.py, lsblk and the I/O scheduler. | 
+
+| 2026-12-22 | Asked Claude to turn my report_notes.md and outputs into a report draft (report.docx) under 10 pages, with my photos. | Rewrote the whole draft in my own words; Claude checked that no number changed, filled the group field (24.1) and exported report.pdf. |
+| 2026-12-22 | Asked what common.py is and how it works. | Claude explained header() and read_params(); I can explain them in the defense. |
+| 2026-12-22 | Asked Claude to check my GitHub repository. | It found that report.pdf on GitHub was an old version; I replaced it. |

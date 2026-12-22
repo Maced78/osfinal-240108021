@@ -29,3 +29,8 @@ Learned about the size of pages, which was unknown for me, and also how many thr
 - Did: Drew the LRU and Clock tables by hand, committed the photos, then ran paging.py with the Belady search, disk.py and fileio.py.
 - Problem: The Clock table was hard because the R bits and the hand change at every fault; at step 14 all R bits were 1, so the hand had to go a full circle before replacing frame 0. I checked my paper with paging.py -v and they matched.
 - Learned: fsync after every 4 KB block made writing 260 times slower (6.8 MB/s), but one fsync at the end of 64 MB cost almost nothing on my NVMe SSD.
+## Day 5 - 2026-12-22
+- Time: 19:20 - 20:04
+- Did: Turned my notes into the final report, rewrote the draft in my own words, added all photos and exported report.pdf (7 pages). I also renamed the C1 photos to c1.jpg and checked the whole repository.
+- Problem: My Q1 answer said "only a browser is open", but my screenshots show the terminal, VS Code and the Claude app too. I changed the sentence in the report and in machine.md so that the text matches the screenshots, instead of changing the screenshots.
+- Learned: Writing "prediction / result / why different" for every part showed me that most of my wrong guesses came from the same thing: I did not think about what the OS does in between (page cache, GIL, hyperthreads, kernel threads).
